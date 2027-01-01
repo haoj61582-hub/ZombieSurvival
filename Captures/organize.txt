@@ -1,0 +1,48 @@
+copied Assets/ThirdParty/Quaternius/Characters/Superhero_Male_FullBody.fbx -> Assets/GameAssets/Characters/Models/Superhero_Male_FullBody.fbx
+copied Assets/ThirdParty/Quaternius/Characters/Superhero_Female_FullBody.fbx -> Assets/GameAssets/Characters/Models/Superhero_Female_FullBody.fbx
+copied Assets/ThirdParty/Quaternius/Hair/Hair_SimpleParted.fbx -> Assets/GameAssets/Characters/Hair/Hair_SimpleParted.fbx
+copied Assets/ThirdParty/Quaternius/Hair/Hair_Buns.fbx -> Assets/GameAssets/Characters/Hair/Hair_Buns.fbx
+copied Assets/ThirdParty/Quaternius/Hair/Hair_Long.fbx -> Assets/GameAssets/Characters/Hair/Hair_Long.fbx
+copied Assets/ThirdParty/Quaternius/Hair/Hair_Buzzed.fbx -> Assets/GameAssets/Characters/Hair/Hair_Buzzed.fbx
+copied Assets/ThirdParty/Quaternius/Hair/Eyebrows_Regular.fbx -> Assets/GameAssets/Characters/Hair/Eyebrows_Regular.fbx
+copied Assets/ThirdParty/Quaternius/Hair/Eyebrows_Female.fbx -> Assets/GameAssets/Characters/Hair/Eyebrows_Female.fbx
+copied Assets/ThirdParty/Quaternius/Textures/T_Superhero_Male_Ligh.png -> Assets/GameAssets/Characters/Textures/T_Superhero_Male_Ligh.png
+copied Assets/ThirdParty/Quaternius/Textures/T_Superhero_Male_Dark.png -> Assets/GameAssets/Characters/Textures/T_Superhero_Male_Dark.png
+copied Assets/ThirdParty/Quaternius/Textures/T_Superhero_Female_Light_BaseColor.png -> Assets/GameAssets/Characters/Textures/T_Superhero_Female_Light_BaseColor.png
+copied Assets/ThirdParty/Quaternius/Textures/T_Superhero_Female_Dark_BaseColor.png -> Assets/GameAssets/Characters/Textures/T_Superhero_Female_Dark_BaseColor.png
+copied Assets/ThirdParty/Quaternius/Textures/T_Eye_Brown.png -> Assets/GameAssets/Characters/Textures/T_Eye_Brown.png
+copied Assets/ThirdParty/Quaternius/Textures/T_Hair_1_BaseColor.png -> Assets/GameAssets/Characters/Textures/T_Hair_1_BaseColor.png
+copied Assets/ThirdParty/Quaternius/Textures/T_Hair_2_BaseColor.png -> Assets/GameAssets/Characters/Textures/T_Hair_2_BaseColor.png
+copied Assets/ThirdParty/Quaternius/Animations/UAL1_Standard.fbx -> Assets/GameAssets/Animations/UAL1_Standard.fbx
+copied Assets/ThirdParty/Quaternius/License_BaseCharacters.txt -> Assets/GameAssets/Characters/License_Quaternius_BaseCharacters.txt
+copied Assets/ThirdParty/Quaternius/License_AnimationLibrary.txt -> Assets/GameAssets/Animations/License_Quaternius_AnimationLibrary.txt
+moved Assets/Prefabs -> Assets/GameAssets/Prefabs/Characters
+moved Assets/Shaders -> Assets/GameAssets/Shaders
+moved Assets/Art/Characters/Parts -> Assets/_Archive/Art/Characters/Parts
+moved Assets/Art/Characters/Reference -> Assets/_Archive/Art/Characters/Reference
+removed empty Assets/Art/Characters
+removed empty Assets/Art
+exported Assets/GameAssets/Objects/Ground/Ground_Grass.png
+exported Assets/GameAssets/Objects/Ground/Ground_Road.png
+exported Assets/GameAssets/Objects/Ground/Ground_RoadDash.png
+exported Assets/GameAssets/Objects/Ground/Ground_Sidewalk.png
+exported Assets/GameAssets/Objects/Floors/Floor_Wood.png
+exported Assets/GameAssets/Objects/Floors/Floor_Tile.png
+exported Assets/GameAssets/Objects/Floors/Floor_Concrete.png
+exported Assets/GameAssets/Objects/Floors/Floor_Rubble.png
+exported Assets/GameAssets/Objects/Stairs/Stairs_Up_S.png
+exported Assets/GameAssets/Objects/Stairs/Stairs_Up_N.png
+exported Assets/GameAssets/Objects/Stairs/Stairs_Up_W.png
+exported Assets/GameAssets/Objects/Stairs/Stairs_Up_E.png
+exported Assets/GameAssets/Objects/Stairs/Stairs_Down_S.png
+exported Assets/GameAssets/Objects/Stairs/Stairs_Down_N.png
+exported Assets/GameAssets/Objects/Stairs/Stairs_Down_W.png
+exported Assets/GameAssets/Objects/Stairs/Stairs_Down_E.png
+exported Assets/GameAssets/Objects/Roofs/Roof_Base.png
+exported Assets/GameAssets/Objects/Walls/Wall_Wood.png
+exported Assets/GameAssets/Objects/Walls/Wall_Brick.png
+exported Assets/GameAssets/Objects/Walls/Wall_Concrete.png
+WorldArtLibrary: 20 textures
+CharacterLibrary rebuilt from GameAssets: True
+removed empty Assets/Resources
+DONE

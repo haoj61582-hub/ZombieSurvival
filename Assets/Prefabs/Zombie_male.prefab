@@ -1,0 +1,241 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7453013273697238704
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2915393251281074864}
+  - component: {fileID: 2861815483301435260}
+  - component: {fileID: 8818397857473475495}
+  - component: {fileID: 4097332752080439549}
+  - component: {fileID: 2141377100389839802}
+  - component: {fileID: 5464626412806453922}
+  - component: {fileID: 2703610584435915049}
+  m_Layer: 0
+  m_Name: Zombie_male
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2915393251281074864
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7453013273697238704}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4454959581810656256}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!50 &2861815483301435260
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7453013273697238704}
+  m_BodyType: 0
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 0
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 4
+--- !u!58 &8818397857473475495
+CircleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7453013273697238704}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0.1}
+  m_Radius: 0.22
+--- !u!114 &4097332752080439549
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7453013273697238704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f65ae21569a74d24e9dbb6e08d5bb8da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieSurvival.World.FloorAgent
+  level: 0
+--- !u!114 &2141377100389839802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7453013273697238704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2717253442d3e74f9b1dce2807b338e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieSurvival.Gameplay.Health
+  max: 60
+--- !u!210 &5464626412806453922
+SortingGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7453013273697238704}
+  m_Enabled: 1
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_SortAtRoot: 0
+  m_Sort3DAs2D: 0
+--- !u!114 &2703610584435915049
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7453013273697238704}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0f627c8841cb2c45aa4c003bd431710, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieSurvival.Gameplay.Zombie
+  wanderSpeed: 0.7
+  investigateSpeed: 1.3
+  chaseSpeed: 2
+  visionRange: 7
+  visionAngle: 110
+  hearingMultiplier: 1
+  visionScale: 1
+  attackRange: 0.8
+  attackInterval: 1.2
+  attackDamage: 10
+  rig: {fileID: 656364356311457679}
+--- !u!1 &7593160837630962345
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4454959581810656256}
+  - component: {fileID: 656364356311457679}
+  m_Layer: 0
+  m_Name: Rig
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4454959581810656256
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7593160837630962345}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.55, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2915393251281074864}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &656364356311457679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7593160837630962345}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a56bc21054de2d540923a4374c183fef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieSurvival.Character.CharacterRig
+  torso: {fileID: 21300000, guid: a4c048e9ec5e7a34eb2e02814f5baa61, type: 3}
+  upperArm: {fileID: 21300000, guid: 2d7d577a6b84b0347bb3fd66033a826a, type: 3}
+  foreArm: {fileID: 21300000, guid: de5c538ac2fe8df49b2ba1d2275af6cf, type: 3}
+  thigh: {fileID: 21300000, guid: 83c2f5767dbba734385123ea9f5879c4, type: 3}
+  shin: {fileID: 21300000, guid: b81edfb23364baf408fdad64232d2c12, type: 3}
+  foot: {fileID: 21300000, guid: 3b6ef78bb8d02ed47b5b17f1a1115654, type: 3}
+  torsoBack: {fileID: 21300000, guid: c7df80fd3097ca846adab3c985aa54e0, type: 3}
+  footBack: {fileID: 21300000, guid: 47dc8c98b9d67df48be70d802baf3b20, type: 3}
+  headFront: {fileID: 0}
+  headBack: {fileID: 0}
+  headOffset: {x: 0.01, y: 0}
+  shoulderNear: {x: -0.16666667, y: -0.16666667}
+  shoulderFar: {x: 0.16666667, y: -0.16666667}
+  hipNear: {x: -0.083333336, y: -0.6041667}
+  hipFar: {x: 0.083333336, y: -0.6041667}
+  upperArmEnd: {x: 0, y: -0.32291666}
+  foreArmEnd: {x: 0, y: -0.38541666}
+  thighEnd: {x: 0, y: -0.41666666}
+  shinEnd: {x: 0, y: -0.38541666}
+  farTint: 0.78
+  skinTint: {r: 0.7, g: 0.86, b: 0.6, a: 1}
+  faceLeft: 0
+  showBack: 0
+  externalDrive: 1
+  walk: 1
+  walkSpeed: 7
+  swing: 24
+  bob: 0.02
+  phase: 0
+  moveBlend: 0
+  crouch: 0
+  armRaise: 0

@@ -1,0 +1,405 @@
+﻿{
+    "scale":  3,
+    "parts":  [
+                  {
+                      "name":  "female_back34_torso",
+                      "pivotX":  25,
+                      "pivotY":  0,
+                      "h":  66,
+                      "joints":  [
+                                     {
+                                         "y":  58,
+                                         "name":  "hip_near",
+                                         "x":  17
+                                     },
+                                     {
+                                         "y":  0,
+                                         "name":  "neck",
+                                         "x":  25
+                                     },
+                                     {
+                                         "y":  16,
+                                         "name":  "shoulder_near",
+                                         "x":  12
+                                     },
+                                     {
+                                         "y":  58,
+                                         "name":  "hip_far",
+                                         "x":  33
+                                     },
+                                     {
+                                         "y":  16,
+                                         "name":  "shoulder_far",
+                                         "x":  38
+                                     }
+                                 ],
+                      "w":  50
+                  },
+                  {
+                      "name":  "female_back34_upperarm",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  39,
+                      "joints":  [
+                                     {
+                                         "y":  34,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "female_back34_forearm",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  45,
+                      "joints":  [
+                                     {
+                                         "y":  40,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "female_back34_thigh",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  48,
+                      "joints":  [
+                                     {
+                                         "y":  43,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "female_back34_shin",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  45,
+                      "joints":  [
+                                     {
+                                         "y":  40,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "female_back34_foot",
+                      "pivotX":  9,
+                      "pivotY":  2,
+                      "h":  15,
+                      "joints":  [
+
+                                 ],
+                      "w":  20
+                  },
+                  {
+                      "name":  "female_front34_torso",
+                      "pivotX":  25,
+                      "pivotY":  0,
+                      "h":  66,
+                      "joints":  [
+                                     {
+                                         "y":  58,
+                                         "name":  "hip_near",
+                                         "x":  17
+                                     },
+                                     {
+                                         "y":  0,
+                                         "name":  "neck",
+                                         "x":  25
+                                     },
+                                     {
+                                         "y":  16,
+                                         "name":  "shoulder_near",
+                                         "x":  12
+                                     },
+                                     {
+                                         "y":  58,
+                                         "name":  "hip_far",
+                                         "x":  33
+                                     },
+                                     {
+                                         "y":  16,
+                                         "name":  "shoulder_far",
+                                         "x":  38
+                                     }
+                                 ],
+                      "w":  50
+                  },
+                  {
+                      "name":  "female_front34_upperarm",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  39,
+                      "joints":  [
+                                     {
+                                         "y":  34,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "female_front34_forearm",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  45,
+                      "joints":  [
+                                     {
+                                         "y":  40,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "female_front34_thigh",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  48,
+                      "joints":  [
+                                     {
+                                         "y":  43,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "female_front34_shin",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  45,
+                      "joints":  [
+                                     {
+                                         "y":  40,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "female_front34_foot",
+                      "pivotX":  8,
+                      "pivotY":  2,
+                      "h":  15,
+                      "joints":  [
+
+                                 ],
+                      "w":  28
+                  },
+                  {
+                      "name":  "male_back34_torso",
+                      "pivotX":  25,
+                      "pivotY":  0,
+                      "h":  66,
+                      "joints":  [
+                                     {
+                                         "y":  58,
+                                         "name":  "hip_near",
+                                         "x":  17
+                                     },
+                                     {
+                                         "y":  0,
+                                         "name":  "neck",
+                                         "x":  25
+                                     },
+                                     {
+                                         "y":  16,
+                                         "name":  "shoulder_near",
+                                         "x":  9
+                                     },
+                                     {
+                                         "y":  58,
+                                         "name":  "hip_far",
+                                         "x":  33
+                                     },
+                                     {
+                                         "y":  16,
+                                         "name":  "shoulder_far",
+                                         "x":  41
+                                     }
+                                 ],
+                      "w":  50
+                  },
+                  {
+                      "name":  "male_back34_upperarm",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  39,
+                      "joints":  [
+                                     {
+                                         "y":  34,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "male_back34_forearm",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  45,
+                      "joints":  [
+                                     {
+                                         "y":  40,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "male_back34_thigh",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  48,
+                      "joints":  [
+                                     {
+                                         "y":  43,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "male_back34_shin",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  45,
+                      "joints":  [
+                                     {
+                                         "y":  40,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "male_back34_foot",
+                      "pivotX":  9,
+                      "pivotY":  2,
+                      "h":  15,
+                      "joints":  [
+
+                                 ],
+                      "w":  20
+                  },
+                  {
+                      "name":  "male_front34_torso",
+                      "pivotX":  25,
+                      "pivotY":  0,
+                      "h":  66,
+                      "joints":  [
+                                     {
+                                         "y":  58,
+                                         "name":  "hip_near",
+                                         "x":  17
+                                     },
+                                     {
+                                         "y":  0,
+                                         "name":  "neck",
+                                         "x":  25
+                                     },
+                                     {
+                                         "y":  16,
+                                         "name":  "shoulder_near",
+                                         "x":  9
+                                     },
+                                     {
+                                         "y":  58,
+                                         "name":  "hip_far",
+                                         "x":  33
+                                     },
+                                     {
+                                         "y":  16,
+                                         "name":  "shoulder_far",
+                                         "x":  41
+                                     }
+                                 ],
+                      "w":  50
+                  },
+                  {
+                      "name":  "male_front34_upperarm",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  39,
+                      "joints":  [
+                                     {
+                                         "y":  34,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "male_front34_forearm",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  45,
+                      "joints":  [
+                                     {
+                                         "y":  40,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "male_front34_thigh",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  48,
+                      "joints":  [
+                                     {
+                                         "y":  43,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "male_front34_shin",
+                      "pivotX":  13,
+                      "pivotY":  3,
+                      "h":  45,
+                      "joints":  [
+                                     {
+                                         "y":  40,
+                                         "name":  "end",
+                                         "x":  13
+                                     }
+                                 ],
+                      "w":  26
+                  },
+                  {
+                      "name":  "male_front34_foot",
+                      "pivotX":  8,
+                      "pivotY":  2,
+                      "h":  15,
+                      "joints":  [
+
+                                 ],
+                      "w":  28
+                  }
+              ]
+}

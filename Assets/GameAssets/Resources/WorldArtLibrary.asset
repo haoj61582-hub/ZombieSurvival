@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0786c89a9217b794da4878124cd2575b, type: 3}
+  m_Name: WorldArtLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieSurvival.World.WorldArtLibrary
+  textures:
+  - {fileID: 2800000, guid: 4ebd0c4bdd732e647ba5c1929af27a98, type: 3}
+  - {fileID: 2800000, guid: aab5c70397e34fa4cb834c8a1ce72de8, type: 3}
+  - {fileID: 2800000, guid: 49e2e302d5250494d915c29dd4d4579a, type: 3}
+  - {fileID: 2800000, guid: a3b9e95f7313f1d4a84ff1e706583ef8, type: 3}
+  - {fileID: 2800000, guid: 5aec61e5651f8f94fb01e80b0bb672a0, type: 3}
+  - {fileID: 2800000, guid: feac8d1ab7f972b40a0d7296652a2725, type: 3}
+  - {fileID: 2800000, guid: e96a1fd9f1cf7c445b1c14036cd4d9c7, type: 3}
+  - {fileID: 2800000, guid: a46731994ba235546a1133f256462d46, type: 3}
+  - {fileID: 2800000, guid: d9afcda735bc2434fb4805e919d6b1fa, type: 3}
+  - {fileID: 2800000, guid: 2f9241b65b75743458de0e7c775b50c7, type: 3}
+  - {fileID: 2800000, guid: 891ccf46e4bf74e43be505098be2a146, type: 3}
+  - {fileID: 2800000, guid: 174d4671b4948da42bce482cb5b65c97, type: 3}
+  - {fileID: 2800000, guid: 4ff15275d516031468090915aa67655b, type: 3}
+  - {fileID: 2800000, guid: 71573e32474549f4b96d8abbe25f3b18, type: 3}
+  - {fileID: 2800000, guid: 748a4729cf8717842a33d815d02ff1ea, type: 3}
+  - {fileID: 2800000, guid: 46b70e2e452eb0c44a27c5f498bf3bec, type: 3}
+  - {fileID: 2800000, guid: 1448ccbeea3d22344b10a2447a1ee894, type: 3}
+  - {fileID: 2800000, guid: 9968b5fcdf62e7c4787a7a738a1d570f, type: 3}
+  - {fileID: 2800000, guid: 4ec8d9f54992135408636e52ffc519de, type: 3}
+  - {fileID: 2800000, guid: b73b5414902470140b55d180a1582141, type: 3}

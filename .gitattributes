@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.fbx binary
+*.png binary
+*.jpg binary
+*.psd binary
+*.wav binary
+*.ogg binary
+*.pptx binary
