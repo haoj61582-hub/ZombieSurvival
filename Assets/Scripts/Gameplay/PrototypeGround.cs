@@ -11,7 +11,7 @@ namespace ZombieSurvival.Gameplay
         {
             var sr = gameObject.GetComponent<SpriteRenderer>();
             if (sr == null) sr = gameObject.AddComponent<SpriteRenderer>();
-            sr.sprite = PlaceholderArt.MakeGroundTile();
+            sr.sprite = ZombieSurvival.World.WorldArt.Grass();
             sr.drawMode = SpriteDrawMode.Tiled;
             sr.size = size;
             sr.sortingOrder = -32000;
